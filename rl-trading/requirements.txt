@@ -1,0 +1,20 @@
+# Reinforcement Learning
+stable-baselines3>=2.2.0
+gymnasium>=0.29.0
+
+# Optional: Ray for distributed training
+# ray[rllib]>=2.8.0
+
+# Trading
+ccxt>=4.2.0
+
+# Core
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.8.0
+plotly>=5.17.0
+
+# Testing
+pytest>=7.4.0
